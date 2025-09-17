@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gela Guela - Cardápio Completo</title>
+<style>
+    body {
+        font-family: 'Arial', sans-serif;
+        background-color: #fff5f5;
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background-color: #c0392b;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2.8em;
+    }
+
+    header p {
+        font-size: 1.2em;
+        margin-top: 5px;
+    }
+
+    .banner {
+        width: 100%;
+        max-height: 400px;
+        object-fit: cover;
+        display: block;
+        margin-bottom: 20px;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 20px 40px;
+    }
+
+    /* Botões de categoria */
+    .tab-buttons {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .tab-buttons button {
+        background-color: #e74c3c;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        margin: 0 5px;
+        font-size: 1em;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    .tab-buttons button:hover, .tab-buttons button.active {
+        background-color: #c0392b;
+    }
+
+    h2 {
+        color: #e74c3c;
+        font-size: 1.8em;
+        border-bottom: 3px solid #e74c3c;
+        padding-bottom: 5px;
+        margin-top: 30px;
+    }
+
+    .category {
+        display: none; /* Inicialmente escondemos todas */
+    }
+
+    .item {
+        display: flex;
+        justify-content: space-between;
+        background-color: #ffecec;
+        padding: 12px 15px;
+        margin: 6px 0;
+        border-radius: 10px;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+        transition: transform 0.2s, box-shadow 0.2s;
+        font-size: 1.1em;
+    }
+
+    .item:hover {
+        transform: scale(1.03);
+        box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    .item-name {
+        font-weight: bold;
+    }
+
+    .item-price {
+        color: #27ae60;
+        font-weight: bold;
+    }
+
+    @media (max-width: 600px) {
+        .item {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .item-price {
+            margin-top: 5px;
+        }
+    }
+</style>
+</head>
+<body>
+<header>
+    <h1>🥩 Gela Guela 🥩</h1>
+    <p>O melhor cardápio de carnes da região!</p>
+</header>
+
+<img src="https://i.postimg.cc/YCrD32s7/Sem-t-tulo.jpg" alt="Gela Guela" class="banner">
+
+<div class="container">
+    <!-- Botões de categoria -->
+    <div class="tab-buttons">
+        <button class="tab-btn active" onclick="openCategory('bovinos')">🐄 Bovinos</button>
+        <button class="tab-btn" onclick="openCategory('aves')">🐔 Aves</button>
+        <button class="tab-btn" onclick="openCategory('suinas')">🐖 Suínas</button>
+    </div>
+
+    <!-- Bovinos -->
+    <div id="bovinos" class="category" style="display: block;">
+        <h2>🐄 Bovinos</h2>
+        <div class="item"><span class="item-name">Carne de sol</span><span class="item-price">R$ 44,99</span></div>
+        <div class="item"><span class="item-name">Contra filé</span><span class="item-price">R$ 38,99</span></div>
+        <div class="item"><span class="item-name">Coxão mole</span><span class="item-price">R$ 37,99</span></div>
+        <div class="item"><span class="item-name">Coxão duro</span><span class="item-price">R$ 36,00</span></div>
+        <div class="item"><span class="item-name">Alcatra</span><span class="item-price">R$ 40,50</span></div>
+        <div class="item"><span class="item-name">Largarto</span><span class="item-price">R$ 35,99</span></div>
+        <div class="item"><span class="item-name">Patinho</span><span class="item-price">R$ 36,99</span></div>
+        <div class="item"><span class="item-name">Filé mignon</span><span class="item-price">R$ 49,99</span></div>
+        <div class="item"><span class="item-name">Picanha</span><span class="item-price">R$ 49,99</span></div>
+        <div class="item"><span class="item-name">Capa de contra filé</span><span class="item-price">R$ 31,99</span></div>
+        <div class="item"><span class="item-name">Miolo do acém</span><span class="item-price">R$ 31,99</span></div>
+        <div class="item"><span class="item-name">Paleta grossa</span><span class="item-price">R$ 29,99</span></div>
+        <div class="item"><span class="item-name">Paleta fina</span><span class="item-price">R$ 29,99</span></div>
+        <div class="item"><span class="item-name">Peixinho</span><span class="item-price">R$ 31,99</span></div>
+        <div class="item"><span class="item-name">Peito bovino</span><span class="item-price">R$ 26,99</span></div>
+        <div class="item"><span class="item-name">Acém</span><span class="item-price">R$ 27,99</span></div>
+        <div class="item"><span class="item-name">Músculo</span><span class="item-price">R$ 26,99</span></div>
+        <div class="item"><span class="item-name">Acém com osso</span><span class="item-price">R$ 18,99</span></div>
+        <div class="item"><span class="item-name">Chambaril</span><span class="item-price">R$ 22,00</span></div>
+        <div class="item"><span class="item-name">Costela do peito</span><span class="item-price">R$ 15,99</span></div>
+        <div class="item"><span class="item-name">Costela midinha</span><span class="item-price">R$ 22,00</span></div>
+        <div class="item"><span class="item-name">Carne moída</span><span class="item-price">R$ 27,99</span></div>
+        <div class="item"><span class="item-name">Retalho</span><span class="item-price">R$ 21,99</span></div>
+        <div class="item"><span class="item-name">Osso do patinho</span><span class="item-price">R$ 5,50</span></div>
+        <div class="item"><span class="item-name">Rabada</span><span class="item-price">R$ 35,99</span></div>
+        <div class="item"><span class="item-name">Coração</span><span class="item-price">R$ 9,99</span></div>
+        <div class="item"><span class="item-name">Fígado</span><span class="item-price">R$ 12,99</span></div>
+        <div class="item"><span class="item-name">Língua</span><span class="item-price">R$ 9,90</span></div>
+        <div class="item"><span class="item-name">Mocotó</span><span class="item-price">R$ 9,99</span></div>
+        <div class="item"><span class="item-name">Bucho</span><span class="item-price">R$ 18,99</span></div>
+    </div>
+
+    <!-- Aves -->
+    <div id="aves" class="category">
+        <h2>🐔 Aves</h2>
+        <div class="item"><span class="item-name">Frango resfriado</span><span class="item-price">R$ 9,99</span></div>
+        <div class="item"><span class="item-name">Coxão de frango</span><span class="item-price">R$ 12,99</span></div>
+        <div class="item"><span class="item-name">Coxinha da asa</span><span class="item-price">R$ 16,49</span></div>
+        <div class="item"><span class="item-name">Asinha</span><span class="item-price">R$ 14,49</span></div>
+        <div class="item"><span class="item-name">Fele de peito</span><span class="item-price">R$ 24,99</span></div>
+        <div class="item"><span class="item-name">Peito com osso</span><span class="item-price">R$ 19,99</span></div>
+        <div class="item"><span class="item-name">Linguiça fina de frango apimentada</span><span class="item-price">R$ 26,99</span></div>
+        <div class="item"><span class="item-name">Linguiça fina sem pimenta</span><span class="item-price">R$ 25,99</span></div>
+        <div class="item"><span class="item-name">Linguiça de frango</span><span class="item-price">R$ 24,99</span></div>
+    </div>
+
+    <!-- Suínas -->
+    <div id="suinas" class="category">
+        <h2>🐖 Suínas</h2>
+        <div class="item"><span class="item-name">Linguiça suína fina apimentada</span><span class="item-price">R$ 26,99</span></div>
+        <div class="item"><span class="item-name">Linguiça suína fina</span><span class="item-price">R$ 25,99</span></div>
+        <div class="item"><span class="item-name">Linguiça mista</span><span class="item-price">R$ 23,99</span></div>
+        <div class="item"><span class="item-name">Linguiça Toscana</span><span class="item-price">R$ 23,99</span></div>
+        <div class="item"><span class="item-name">Linguiça suína da boa</span><span class="item-price">R$ 23,99</span></div>
+        <div class="item"><span class="item-name">Panceta</span><span class="item-price">R$ 25,00</span></div>
+        <div class="item"><span class="item-name">Bisteca</span><span class="item-price">R$ 23,99</span></div>
+        <div class="item"><span class="item-name">Pernil com osso</span><span class="item-price">R$ 25,00</span></div>
+        <div class="item"><span class="item-name">Costelinha</span><span class="item-price">R$ 28,99</span></div>
+        <div class="item"><span class="item-name">Toicinho</span><span class="item-price">R$ 22,50</span></div>
+        <div class="item"><span class="item-name">Pé de porco</span><span class="item-price">R$ 14,99</span></div>
+        <div class="item"><span class="item-name">Orelha salgada</span><span class="item-price">R$ 15,99</span></div>
+    </div>
+</div>
+
+<script>
+function openCategory(categoryId) {
+    // Esconde todas as categorias
+    const categories = document.querySelectorAll('.category');
+    categories.forEach(cat => cat.style.display = 'none');
+
+    // Remove classe ativa dos botões
+    const buttons = document.querySelectorAll('.tab-btn');
+    buttons.forEach(btn => btn.classList.remove('active'));
+
+    // Mostra a categoria selecionada
+    document.getElementById(categoryId).style.display = 'block';
+
+    // Adiciona classe ativa ao botão clicado
+    event.currentTarget.classList.add('active');
+}
+</script>
+</body>
+</html>
